@@ -19,5 +19,5 @@ The example contains the measurement and upload of Co2 concentration level and t
 Based on this document, it is possible to create various low-powered IoT devices to detect temperature, humidity, Co2 concentration and the infrared sensor that captures the presence or the movement direction of the people.
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/29790334/39283634-1b7a025e-494a-11e8-8fac-7512b9600b2c.png" width="800"/>
+<img src="https://user-images.githubusercontent.com/29790334/39283658-3a8b80f0-494a-11e8-8d6e-c8ae579fcd05.png" width="800"/>
 </div>
