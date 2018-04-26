@@ -218,7 +218,7 @@ Queried resource structure is as above.
 
 Co2 concentration data is uploaded under cnt-co2 as above.
 
-<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285143-c9c01054-4951-11e8-8672-f534ef87db32.png"></br>
+<img width="500" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285143-c9c01054-4951-11e8-8672-f534ef87db32.png"></br>
 
 Right click over relay-ctrl cnt and click Create button.
 
