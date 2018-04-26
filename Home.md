@@ -7,7 +7,7 @@
 # nCube : Thyme for Node.js
 
 ## Current Version
-1.0.0
+2.0.0
 
 ## Introduction
 nCube: Thyme for Node.js is developed based on oneM2M AE Node.js. It supports MQTT, HTTP, CoAP communication protocols.
