@@ -15,7 +15,7 @@ In chapter 1, hardware specifications for the development of nCube-Thyme for Nod
 
 ### Raspberry pi 3 Model B </br>
 
-<img width="600" alt="https://user-images.githubusercontent.com/29790334/39283853-4123b06c-494b-11e8-9cce-36f5a7cd85b1.png"></br>
+<img width="600" alt="https://user-images.githubusercontent.com/29790334/39285369-03961c3c-4953-11e8-8725-9c00f1d7f2fb.png"></br>
 
 Raspberry pi 3 Model B contains BCM2837 64Bit Quad Core Processor (1.2GHz) produced by Broadcom. Consist of 1 GB SDRAM, four USB ports, GPIO (General Purpose Input/Output) 40 pin, Ethernet port WiFi, Bluetooth LE and Power supply using 5 pin micro USB (5V, 2.5A).
 It supports OS including NOOBS, Ubuntu Mate, Windows 10 IoT Core, RICS. In this document, Raspbian will be used for the installation.
