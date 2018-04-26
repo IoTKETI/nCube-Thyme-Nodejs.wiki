@@ -55,7 +55,7 @@ From the URL above, go to Raspberry pi homepage and click DOWNLOADS tab.
 
 Click RASPBIAN icon and download Raspbian OS.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284103-aa5a8cf8-494c-11e8-9898-1f5aa5d16f1d.png"></br>
+<img width="200" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284103-aa5a8cf8-494c-11e8-9898-1f5aa5d16f1d.png"></br>
 
 Prepare micro SD that is larger than 8GB and format it into FAT32.
 
