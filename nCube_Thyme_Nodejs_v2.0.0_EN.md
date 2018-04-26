@@ -207,7 +207,7 @@ http://203.253.128.161.7579/Mobius/ae-edu2
 
 <img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285102-8943da1a-4951-11e8-995b-7e7c31cd4382.png"></br>
 
-Put the address above into Resource Path and click Start button. The resource tree created by nCube-Mint board will be presented.
+Put the address above into Resource Path and click Start button. The resource tree created by nCube: Thyme for Node.js board will be presented.
 
 
 <img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285139-c4f3f4dc-4951-11e8-9441-93351cdfbad2.png"></br>
