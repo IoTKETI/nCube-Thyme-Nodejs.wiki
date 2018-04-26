@@ -222,7 +222,7 @@ Co2 concentration data is uploaded under cnt-co2 as above.
 
 Right click over relay-ctrl cnt and click Create button.
 
-<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285180-fe57f02a-4951-11e8-89d7-ab15c22bb03e.png"></br>
+<img width="500" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285180-fe57f02a-4951-11e8-89d7-ab15c22bb03e.png"></br>
 
 From the Create a child resource window, confirm that Content Instance is checked in Select resource type section on the left. Put 1 in the Content(con) section in Fill out resource information on the right. Then, click Create button.
 
