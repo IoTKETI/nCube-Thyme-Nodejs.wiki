@@ -24,7 +24,7 @@ It supports OS including NOOBS, Ubuntu Mate, Windows 10 IoT Core, RICS. In this 
 
 <img width="300" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39283949-dea984d8-494b-11e8-8323-7b7a269e5135.png"></br>
 
-The M1106 Co2 sensor measures the Co2 values from the air and uploads the value to Arduino using the ART port. Output values of 8 bytes (0x16, 0x05, 0x01, 0x02, 0x72, 0x01, 0xD6, 0x9) can be obtained from the input values of 4 bytes (0x11, 0x01, 0x01, 0xED). The output value of 5, 6 bytes (0x02, 0x72) indicates the Co2 concentration. For instance, 0x0272 =
+The M1106 Co2 sensor measures the Co2 values from the air and uploads the value to Raspberry using the ART port. Output values of 8 bytes (0x16, 0x05, 0x01, 0x02, 0x72, 0x01, 0xD6, 0x9) can be obtained from the input values of 4 bytes (0x11, 0x01, 0x01, 0xED). The output value of 5, 6 bytes (0x02, 0x72) indicates the Co2 concentration. For instance, 0x0272 =
 626 is identical with 626ppm value of the Co2 concentration.
 
 ### PL2303 USB UART Board
