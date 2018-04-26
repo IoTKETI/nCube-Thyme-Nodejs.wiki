@@ -22,20 +22,20 @@ It supports OS including NOOBS, Ubuntu Mate, Windows 10 IoT Core, RICS. In this 
 
 ### Co2 Sensor
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39283949-dea984d8-494b-11e8-8323-7b7a269e5135.png"></br>
+<img width="300" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39283949-dea984d8-494b-11e8-8323-7b7a269e5135.png"></br>
 
 The M1106 Co2 sensor measures the Co2 values from the air and uploads the value to Arduino using the ART port. Output values of 8 bytes (0x16, 0x05, 0x01, 0x02, 0x72, 0x01, 0xD6, 0x9) can be obtained from the input values of 4 bytes (0x11, 0x01, 0x01, 0xED). The output value of 5, 6 bytes (0x02, 0x72) indicates the Co2 concentration. For instance, 0x0272 =
 626 is identical with 626ppm value of the Co2 concentration.
 
 ### PL2303 USB UART Board
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39283985-15c01482-494c-11e8-809a-ccf7619bcbde.png"></br>
+<img width="300" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39283985-15c01482-494c-11e8-809a-ccf7619bcbde.png"></br>
 
 PL2303 USB UART board is a converter that translates UART serial communication to USB communication.
 
 ### RGB-LED
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284005-317fda04-494c-11e8-983f-a0b0518c84da.png"></br>
+<img width="300" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284005-317fda04-494c-11e8-983f-a0b0518c84da.png"></br>
 
 FE-RGB 3-color LED board operates red, green and blue LEDs depending on the input of R, G, B pins.
 The combination of input values of lights (2(LED On, Off)^3(LED three types)-1(RGB off case) = 7 types) including three basic red, green and blue can be created. 
@@ -158,7 +158,7 @@ In chapter 3, nCube: Thyme for Node.js board installation of Co2 sensor, RGB-LED
 
 ### nCube : Thyme for Node.js + Co2 Sensor
 
-<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284822-329ea2a4-4950-11e8-9812-152d6632e85b.png"></br>
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285499-a7e1af0e-4953-11e8-9952-af461727de2a.png"></br>
 
 Raspberry Pi 3 and Co2 sensor connection is as above.
 
@@ -168,9 +168,9 @@ Connect RGB-LED according to Raspberry Pi 3 GPIO pin setting.
 
 <img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284855-6047bf24-4950-11e8-9929-956e55a3b85f.png"></br>
 
-"gpgio readall" command presents the arrangement and use of the GPIO pin.
+"gpio readall" command presents the arrangement and use of the GPIO pin.
 
-<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284879-7532ae62-4950-11e8-9ada-33423b6ed865.png"></br>
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285484-927c7202-4953-11e8-809e-bc1300d8e194.png"></br>
 
 Connect Raspberry Pi 3 and RGB-LED as above.
 
