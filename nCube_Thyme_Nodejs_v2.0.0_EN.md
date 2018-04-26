@@ -148,6 +148,114 @@ github. Download nCube:Thyme for Node.js.
 
 Download nCube:Thyme for Node.js and save at Raspberry pi using file explorer.
 
-<img width="600" alt="2018-02-14 16:53" src="hhttps://user-images.githubusercontent.com/29790334/39284590-ffde5e5a-494e-11e8-8f70-2bc4ad525e1f.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284788-ff8c226a-494f-11e8-9b7d-31f3c18709d0.png"></br>
 
 Download is successfully done in Raspberry pi as above.
+
+## nCube : Thyme for Node.js Execution
+
+In chapter 3, nCube: Thyme for Node.js board installation of Co2 sensor, RGB-LED and upload of Co2 concentration to IoT Platform will be done. By using IoT Platform, RGB-LED in nCube: Thyme for Node.js control will also be handled.
+
+### nCube : Thyme for Node.js + Co2 Sensor
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284822-329ea2a4-4950-11e8-9812-152d6632e85b.png"></br>
+
+Raspberry Pi 3 and Co2 sensor connection is as above.
+
+### nCube : Thyme for Node.js + RGB-LED
+
+Connect RGB-LED according to Raspberry Pi 3 GPIO pin setting.
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284855-6047bf24-4950-11e8-9929-956e55a3b85f.png"></br>
+
+"gpgio readall" command presents the arrangement and use of the GPIO pin.
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284879-7532ae62-4950-11e8-9ada-33423b6ed865.png"></br>
+
+Connect Raspberry Pi 3 and RGB-LED as above.
+
+### nCube : Thyme for Node.js Configuration
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284935-bd6515d0-4950-11e8-95d9-a68c3818bce5.png"></br>
+
+conf.js file in nCube: Thyme for Node.js is as above.
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284954-d8ed54fc-4950-11e8-8183-fff5c20bd894.png"></br>
+
+The resource structure to be created at IoT Platform by nCube: Thyme for Node.js is as above.
+
+### nCube : Thyme for Node.js Package Installation
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284992-109edd62-4951-11e8-85ac-462e0bae0beb.png"></br>
+
+Inside nCube: Thyme for Node.js directory, input command
+
+"sudo npm install"
+
+and install Node.js package for nCube: Thyme for Node.js execution.
+
+## nCube: Thyme for Node.js Execution Exercise
+
+In this chapter, execution of nCube: Thyme for Node.js and the monitoring of uploading Co2 data and RGB-LED control of Raspberry Pi using Mobius Resource Monitor will be handled.
+
+http://203.253.128.161:7575/
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285101-87098204-4951-11e8-9f30-1c3112b8b192.png"></br>
+
+From the URL above, go to Mobius Resource Monitor web version. Select the Resource Monitor tab to use Resource Monitor function and go to Resource Monitor page.
+http://203.253.128.161.7579/Mobius/ae-edu2
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285102-8943da1a-4951-11e8-995b-7e7c31cd4382.png"></br>
+
+Put the address above into Resource Path and click Start button. The resource tree created by nCube-Mint board will be presented.
+
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285139-c4f3f4dc-4951-11e8-9441-93351cdfbad2.png"></br>
+
+Queried resource structure is as above.
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285141-c7063ad2-4951-11e8-9b25-86b4529d469f.png"></br>
+
+Co2 concentration data is uploaded under cnt-co2 as above.
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285143-c9c01054-4951-11e8-8672-f534ef87db32.png"></br>
+
+Right click over relay-ctrl cnt and click Create button.
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285180-fe57f02a-4951-11e8-89d7-ab15c22bb03e.png"></br>
+
+From the Create a child resource window, confirm that Content Instance is checked in Select resource type section on the left. Put 1 in the Content(con) section in Fill out resource information on the right. Then, click Create button.
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285183-00e3e7b8-4952-11e8-9286-535b2a05b7d7.png"></br>
+
+## Appendix A
+### nCube : Thyme for Node.js Resource Query and Control Using Postman
+
+Browsing Co2 data updated with nCube: Thyme for Node.js and controlling LED are available with Postman Application in Google Chrome. Moreover, AE, CNT, CIN creation and querying with API is also available.
+https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop?utm_source=chrome-ntp-icon
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285291-a0ad070c-4952-11e8-96bb-6c4d1de296e3.png"></br>
+
+Download Postman Application in Google Chrome from the URL link above, and execute.
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285295-a997d586-4952-11e8-8023-4078e8d1d6d9.png"></br>
+
+Go to the ocean official website (http://www.iotocean.org), Download>Mobius Yellow Turtle>POSTMAN Environment Scrip and click mobius-yt-7579.postman_environment.json and download Postman API collection.
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285299-ac6b7ba0-4952-11e8-9b82-b66f7feb725c.png"></br>
+
+Open API collection in Postman by import  import file  choose files, then APIs are added under Collections list on the left. Query cin that contains Co2 data, create cin for RGB-LED control is available using added APIs.
+From the list on the left, select container resource inquiry. Input URL as follows and click
+blue Send button. The list of cin created in co2 are shown as follows.
+203.253.128.161:7579/Mobius/ae-edu2/cnt-co2?fu=1
+
+<img width="800" alt="2018-02-14 16:53" src="(https://user-images.githubusercontent.com/29790334/39285300-aedcd6fe-4952-11e8-8db6-9510d890c310.png"></br>
+
+Copy one of cin names, then select contentinstance resource query from the list on the left. Input URL as follows then click Send button. Co2 concentration values those are uploaded under con field inside cin are shown as follows. 203.253.128.161:7579/Mobius/ae-edu2/cnt-co2/[contentinstance resource name]
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285303-b1356704-4952-11e8-9d22-df22903345e1.png"></br>
+
+Select contentinstance Resource Creation from the left list for RGB-LED control. Input URL as follows and put the values under con and Body section. Click Send button and the RGBLED control will successfully work.
+203.253.128.161:7579/Mobius/ae-edu2/cnt-led
+
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39285308-b5f09f7a-4952-11e8-9954-f80d822a3434.png"></br>
