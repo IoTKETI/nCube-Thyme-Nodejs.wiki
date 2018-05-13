@@ -120,7 +120,7 @@ Node.js 설치가 완료되면, 버전확인을 통해 Node.js 설치가 완료�
 
 "sudo service smbd restart" 명령어를 통해 Samba 설정 사항들이 반영될 수 있도록 Samba를 재시작한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284467-67af6854-494e-11e8-9344-dc306ca6ed70.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967117-0e8bd892-56f1-11e8-8af0-eb1d1efe6584.png"></br>
 
 <img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284505-9922d15a-494e-11e8-83fc-f8d218b68e6c.png"></br>
 
