@@ -143,7 +143,7 @@ https://github.com/IoTKETI/nCube-Thyme-Node.js
 
 nCube: Thyme for Node.js를 다운로드 받고, 파일 탐색기를 통해 Raspberry pi에 저장한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284788-ff8c226a-494f-11e8-9b7d-31f3c18709d0.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967191-17a326f0-56f2-11e8-8b6a-27e1cd9b3541.PNG"></br>
 
 Raspberry pi에 성공적으로 다운로드 된 것을 확인 할 수 있다.
 
