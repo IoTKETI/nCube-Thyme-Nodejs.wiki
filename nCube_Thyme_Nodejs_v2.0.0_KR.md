@@ -88,6 +88,7 @@ Node.js와 Samba설치 이전에 repository update와 패키지 upgrade를 하�
 nCube: Thyme for Node.js 구동을 위해 Node.js 패키지를 설치한다.
 기존에 설치된 Node.js 패키지를 제거하고, 새로 Node.sj 패키지를 다운로드하여 설치한다.
 먼저, 기존에 설치된 nodejs를 설치한다.
+
 <img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39966926-78a36450-56ee-11e8-8c1d-de1ea73d45ce.PNG"></br>
 
 새로 설치할 최신버전 node-js 패키지를 추가한다.
