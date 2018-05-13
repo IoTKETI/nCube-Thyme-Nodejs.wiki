@@ -87,22 +87,20 @@ Node.js와 Samba설치 이전에 repository update와 패키지 upgrade를 하�
 
 nCube: Thyme for Node.js 구동을 위해 Node.js 패키지를 설치한다.
 기존에 설치된 Node.js 패키지를 제거하고, 새로 Node.sj 패키지를 다운로드하여 설치한다.
-
+먼저, 기존에 설치된 nodejs를 설치한다.
 <img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39966926-78a36450-56ee-11e8-8c1d-de1ea73d45ce.PNG"></br>
 
-node 디렉토리를 생성하고, 기존의 Node.js 패키지를 제거한다.
+새로 설치할 최신버전 node-js 패키지를 추가한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39966938-97308d08-56ee-11e8-9b3e-1560794fe24a.PNG"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967001-8e399572-56ef-11e8-966d-a2f1a03f2b57.png"></br>
 
-"wget" 명령어를 이용하여 새로운 Node.js 패키지를 다운로드한다.
-
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39966939-975fd054-56ee-11e8-91b2-8427cb3e4336.PNG"></br>
-
-"dpkg" 명령어를 이용하여 다운로드 받은 Node.js 패키지를 설치한다.
+패키지 추가가 완료되면 "sudo apt-get install -y nodejs" 명령어를 통해 설치한다.
 
 <img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39966940-978d0894-56ee-11e8-9b18-258a2dc583dc.PNG"></br>
 
 Node.js 설치가 완료되면, 버전확인을 통해 Node.js 설치가 완료된것이지를 확인한다.
+
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967033-ef1910f2-56ef-11e8-852d-9e05069cee8e.PNG"></br>
 
 ## Samba FTP Server Installation
 
