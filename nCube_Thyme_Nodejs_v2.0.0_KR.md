@@ -172,7 +172,7 @@ Raspberry Pi 3의 GPIO 핀 설정을 확인하여 RGB-LED를 연결한다.
 
 ### nCube : Thyme for Node.js Configuration
 
-<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284935-bd6515d0-4950-11e8-95d9-a68c3818bce5.png"></br>
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967261-4b6cfffa-56f3-11e8-9f23-a3e12a766caf.PNG"></br>
 
 nCube : Thyme for Node.js의 conf.js 파일의 내용은 위와 같다.
 
