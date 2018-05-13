@@ -73,7 +73,7 @@ https://sourceforge.net/projects/win32diskimager/
 Image File 항목에 다운로드받은 Raspberry OS 이미지를 선택하고, Device항목에 포맷한 microSD카드를 선택하고, Write 버튼을 클릭하여 Raspberry OS를 microSD에 덮어씌운다.
 작업이 완료된 후 microSD를 Raspberry pi 3에 삽입하고, 전원을 연결한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284175-faf62046-494c-11e8-89dc-a7b218fd105d.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967216-6b8dcfd6-56f2-11e8-9137-9a2dbd25e5c7.png"></br>
 
 원격으로 Raspberry pi 3 에 접근하여 작업하기 위해 터미널의 ssh 명령어 사용 또는 putty를 설치하여 ssh를 사용한다.
 Host주소는 Raspberry pi 3 의 ip 주소이머, 계정은 "pi", 비밀번호는 "raspberry" 이다.
