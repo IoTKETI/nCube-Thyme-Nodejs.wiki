@@ -106,29 +106,21 @@ Node.js 설치가 완료되면, 버전확인을 통해 Node.js 설치가 완료�
 ## Samba FTP Server Installation
 
 개발환경에서 Raspberry pi 3 과 파일 공유를 위해 Samba FTP 서버를 설치한다.
-
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284375-e4680faa-494d-11e8-8999-4c3415715739.png"></br>
-
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284387-edb91ffe-494d-11e8-9d97-0b91f00759d2.png"></br>
-
 "apt-get" 명령어를 이용하여 Samba를 설치한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284399-049bab24-494e-11e8-8ab1-fcf5b38f8f6a.png"></br>
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284423-202f7398-494e-11e8-8440-fe9b49605c11.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967093-ce38275a-56f0-11e8-9bb6-813168345ab5.png"></br>
 
 설치가 완료되면 "smbpasswd" 명령어를 이용하여 Samba의 새 사용자를 등록한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284446-3caba7bc-494e-11e8-9ee1-a55a521bba47.png"></br>
-
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284452-4dea4c0e-494e-11e8-8fed-32e849ffef0f.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967115-06ddbb2e-56f1-11e8-99a3-3ea5b662e5d7.png"></br>
 
 /etc/samba/smb.conf 파일을 수정하여 사용자 설정을 완료한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284467-67af6854-494e-11e8-9344-dc306ca6ed70.png"></br>
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284484-817183a8-494e-11e8-95ec-dc9d30d24a1c.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967116-0bb36680-56f1-11e8-8329-5c185d752c2a.png"></br>
 
 "sudo service smbd restart" 명령어를 통해 Samba 설정 사항들이 반영될 수 있도록 Samba를 재시작한다.
 
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284467-67af6854-494e-11e8-9344-dc306ca6ed70.png"></br>
 
 <img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284505-9922d15a-494e-11e8-83fc-f8d218b68e6c.png"></br>
 
