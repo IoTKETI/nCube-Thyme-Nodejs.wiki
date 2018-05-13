@@ -86,24 +86,21 @@ Node.js와 Samba설치 이전에 repository update와 패키지 upgrade를 하�
 ### Node.js Installation
 
 nCube: Thyme for Node.js 구동을 위해 Node.js 패키지를 설치한다.
-
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284261-5c1a5b80-494d-11e8-8e98-5a270e6875ab.png"></br>
-
 기존에 설치된 Node.js 패키지를 제거하고, 새로 Node.sj 패키지를 다운로드하여 설치한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284278-72a22fb8-494d-11e8-9122-4df9821d02dd.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39966926-78a36450-56ee-11e8-8c1d-de1ea73d45ce.PNG"></br>
 
 node 디렉토리를 생성하고, 기존의 Node.js 패키지를 제거한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284281-74e2c62a-494d-11e8-93ba-30c5294e0f62.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39966938-97308d08-56ee-11e8-9b3e-1560794fe24a.PNG"></br>
 
 "wget" 명령어를 이용하여 새로운 Node.js 패키지를 다운로드한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284283-7698ca50-494d-11e8-801b-8ec3f3286cad.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39966939-975fd054-56ee-11e8-91b2-8427cb3e4336.PNG"></br>
 
 "dpkg" 명령어를 이용하여 다운로드 받은 Node.js 패키지를 설치한다.
 
-<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284292-7a16db18-494d-11e8-8777-b7c37657ef57.png"></br>
+<img width="600" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39966940-978d0894-56ee-11e8-9b18-258a2dc583dc.PNG"></br>
 
 Node.js 설치가 완료되면, 버전확인을 통해 Node.js 설치가 완료된것이지를 확인한다.
 
