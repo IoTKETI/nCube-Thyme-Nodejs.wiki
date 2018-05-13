@@ -164,7 +164,7 @@ Raspberry Pi 3 와 Co2센서의 연결 그림은 위와 같다.
 Connect RGB-LED according to Raspberry Pi 3 GPIO pin setting.
 Raspberry Pi 3의 GPIO 핀 설정을 확인하여 RGB-LED를 연결한다.
 
-<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284855-6047bf24-4950-11e8-9929-956e55a3b85f.png"></br>
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967232-ba6bdcce-56f2-11e8-9058-af707144603f.PNG"></br>
 
 "gpio readall" 명령어를 통해 GPIO핀의 배열과 용도에 대해 알 수 있다.
 
