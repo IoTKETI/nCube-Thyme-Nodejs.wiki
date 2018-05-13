@@ -174,15 +174,9 @@ Raspberry Pi 3의 GPIO 핀 설정을 확인하여 RGB-LED를 연결한다.
 
 <img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967261-4b6cfffa-56f3-11e8-9f23-a3e12a766caf.PNG"></br>
 
-nCube : Thyme for Node.js의 conf.js 파일의 내용은 위와 같다.
-
-<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284954-d8ed54fc-4950-11e8-8183-fff5c20bd894.png"></br>
-
-nCube : Thyme for Node.js 가 IoT Paltform에 생성할 리소스 구조는 위의 그림과 같이 나타낼 수 있다.
-
 ### nCube : Thyme for Node.js Package Installation
 
-<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39284992-109edd62-4951-11e8-85ac-462e0bae0beb.png"></br>
+<img width="800" alt="2018-02-14 16:53" src="https://user-images.githubusercontent.com/29790334/39967337-398d0ae0-56f4-11e8-9512-18ba34ba6eb3.png"></br>
 
 다운로드 받은 nCube : Thyme for Node.js 디렉토리 내에서 "npm install" 명령어를 입력하여 nCube : Thyme for Node.js 구동에 필요한 Node.js 패키지를 설치한다.
 
